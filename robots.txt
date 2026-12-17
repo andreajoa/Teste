@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teste-triagem.neuromargareth.com.br/sitemap.xml
